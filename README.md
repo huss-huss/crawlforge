@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/huss-huss/crawlforge/actions/workflows/ci.yml/badge.svg)](https://github.com/huss-huss/crawlforge/actions/workflows/ci.yml)
 
+![Terminal demo](docs/demo.gif)
+
 **A resilient, observable data extraction framework for async Python.**
 
 CrawlForge is a small crawling framework built on `asyncio` + `httpx`. You write a spider; the
